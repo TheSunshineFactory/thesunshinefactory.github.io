@@ -1,0 +1,97 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The Sunshine Factory</title><meta name="description" content="A father and son making cool things together, between climbing and snowboarding adventures."><meta name="theme-color" content="#ffb257"><link rel="icon" href="favicon.svg" type="image/svg+xml"><style>
+@font-face{font-family:Baloo;src:url(Baloo2-latin.woff2) format("woff2");font-weight:400 800}
+@font-face{font-family:Nunito;src:url(Nunito-latin.woff2) format("woff2");font-weight:400 900}
+:root{--ink:#2a2140;--orange:#ffb257;--sun:#ffd66b;--blue:#2f7fd8;--cream:#fff8ec}
+*{box-sizing:border-box}body{margin:0;font:18px/1.6 Nunito,system-ui,sans-serif;color:var(--ink);background:var(--cream)}
+.hero{background:#2a2140;border-bottom:4px solid var(--ink);text-align:center;color:var(--cream)}
+.scene{display:block;width:100%;height:clamp(300px,52vw,560px)}
+.title{padding:6px 20px 40px;background:#2a2140}
+.title h1{color:#ffd66b}
+h1{font:800 clamp(38px,9vw,64px)/1.05 Baloo,sans-serif;margin:18px 0 10px}
+.tag{font-size:20px;max-width:560px;margin:0 auto 28px}
+main{max-width:720px;margin:0 auto;padding:36px 20px 48px}
+h2{font:700 26px/1.2 Baloo,sans-serif;margin:34px 0 10px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}
+.chip{background:#fff;border:3px solid var(--ink);border-radius:999px;padding:6px 16px;font-weight:800}
+.card{display:flex;gap:16px;align-items:center;background:#fff;border:3px solid var(--ink);border-radius:18px;padding:16px 18px;text-decoration:none;color:var(--ink);box-shadow:0 5px 0 var(--ink)}
+.card img{width:72px;height:72px;border-radius:17px;border:3px solid var(--ink)}
+.card b{font:700 23px/1.1 Baloo,sans-serif;display:block}
+.card span{color:#6b6280;font-size:16px}
+footer{max-width:720px;margin:0 auto;padding:0 20px 32px;font-size:14px;color:#6b6280}
+a{color:var(--blue)}
+</style></head><body>
+<section class="hero">
+<svg class="scene" viewBox="0 0 1200 620" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration: a dad and his teenage son at a desk at night, lit by glowing screens">
+<defs>
+<linearGradient id="room" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b1530"/><stop offset="1" stop-color="#2a2140"/></linearGradient>
+<radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffd66b" stop-opacity=".55"/><stop offset=".5" stop-color="#ffb257" stop-opacity=".18"/><stop offset="1" stop-color="#ffb257" stop-opacity="0"/></radialGradient>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b2a5c"/><stop offset="1" stop-color="#4a3f7a"/></linearGradient>
+<linearGradient id="scr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff3b0"/><stop offset="1" stop-color="#ffc56b"/></linearGradient>
+<clipPath id="win"><rect x="70" y="70" width="210" height="170" rx="14"/></clipPath>
+</defs>
+<rect width="1200" height="620" fill="url(#room)"/>
+<!-- window -->
+<g clip-path="url(#win)"><rect x="70" y="70" width="210" height="170" fill="url(#sky)"/>
+<circle cx="232" cy="110" r="18" fill="#fff6d6"/><circle cx="224" cy="104" r="16" fill="#3a3470" opacity=".0"/>
+<g fill="#fff" opacity=".8"><circle cx="110" cy="100" r="2"/><circle cx="160" cy="88" r="1.6"/><circle cx="190" cy="125" r="1.8"/><circle cx="130" cy="135" r="1.4"/></g>
+<path d="M70 240V200l50-55 30 30 45-60 50 55 35-25V240z" fill="#cfd8ff"/>
+<path d="M120 145l-14 16 10-2 6 6 6-8 8 3zM195 115l-16 18 10-3 7 7 7-8 10 2z" fill="#fff"/>
+<path d="M70 240v-18l70-28 60 22 80-30v54z" fill="#8a86c2"/></g>
+<rect x="70" y="70" width="210" height="170" rx="14" fill="none" stroke="#5b5190" stroke-width="8"/><path d="M175 70v170M70 155h210" stroke="#5b5190" stroke-width="6"/>
+<!-- carabiner and rope -->
+<circle cx="1010" cy="90" r="6" fill="#5b5190"/>
+<path d="M1010 96c-14 0-18 14-18 28s6 34 20 34 18-14 18-30-6-32-20-32z" fill="none" stroke="#ffb257" stroke-width="7" stroke-linecap="round"/>
+<path d="M1014 158c-30 30-40 60-10 74s50-30 20-50-60 10-40 50 50 30 40 60" fill="none" stroke="#e86f6f" stroke-width="8" stroke-linecap="round" opacity=".9"/>
+<!-- snowboard -->
+<g transform="rotate(8 1110 380)"><rect x="1082" y="190" width="58" height="330" rx="29" fill="#2f7fd8" stroke="#13102a" stroke-width="5"/><path d="M1095 250h32M1095 450h32" stroke="#ffd66b" stroke-width="10" stroke-linecap="round"/><circle cx="1111" cy="350" r="12" fill="#ffd66b"/></g>
+<!-- glows -->
+<ellipse cx="600" cy="330" rx="520" ry="260" fill="url(#glow)"/>
+<!-- monitors -->
+<g stroke="#13102a" stroke-width="6" stroke-linejoin="round">
+<rect x="300" y="215" width="230" height="160" rx="16" fill="url(#scr)"/>
+<rect x="555" y="195" width="250" height="180" rx="16" fill="url(#scr)"/>
+<rect x="830" y="235" width="170" height="140" rx="16" fill="url(#scr)"/>
+<path d="M405 375v40M680 375v40M915 375v40"/></g>
+<!-- screen 1: road map -->
+<path d="M325 345c40-10 30-60 80-70s40-40 100-40" fill="none" stroke="#2a2140" stroke-width="12" stroke-linecap="round"/>
+<path d="M325 345c40-10 30-60 80-70s40-40 100-40" fill="none" stroke="#fff" stroke-width="3" stroke-dasharray="8 8"/>
+<rect x="392" y="262" width="26" height="16" rx="5" fill="#e86f6f" stroke="#2a2140" stroke-width="3"/>
+<circle cx="505" cy="235" r="9" fill="#2f7fd8" stroke="#2a2140" stroke-width="3"/>
+<!-- screen 2: code -->
+<g stroke-width="9" stroke-linecap="round"><path d="M585 230h70M670 230h40" stroke="#2f7fd8"/><path d="M605 258h90M710 258h50" stroke="#e86f6f"/><path d="M605 286h60M680 286h80" stroke="#2a2140"/><path d="M625 314h110" stroke="#2f7fd8"/><path d="M585 342h50M650 342h30" stroke="#2a2140"/></g>
+<!-- screen 3: sprite -->
+<g fill="#2a2140"><rect x="895" y="275" width="40" height="40" rx="6" fill="#ffb257" stroke="#2a2140" stroke-width="4"/><circle cx="907" cy="292" r="4"/><circle cx="923" cy="292" r="4"/><path d="M905 303q10 8 20 0" fill="none" stroke="#2a2140" stroke-width="3" stroke-linecap="round"/></g>
+<path d="M850 345h130" stroke="#2a2140" stroke-width="5" stroke-linecap="round"/>
+<!-- sparks rising -->
+<g fill="#ffd66b"><path d="M430 160l6 14 14 6-14 6-6 14-6-14-14-6 14-6z"/><path d="M700 120l5 11 11 5-11 5-5 11-5-11-11-5 11-5z"/><path d="M930 175l4 9 9 4-9 4-4 9-4-9-9-4 9-4z"/></g>
+<g fill="none" stroke="#ffd66b" stroke-width="4" stroke-linecap="round"><circle cx="560" cy="135" r="11"/><path d="M560 115v-6M560 161v-6M540 135h-6M586 135h-6"/><path d="M820 150c10-14 26-14 32 0" /></g>
+<g fill="#fff3b0" opacity=".7"><circle cx="500" cy="180" r="3"/><circle cx="790" cy="190" r="3"/><circle cx="640" cy="160" r="2.5"/><circle cx="360" cy="190" r="2.5"/></g>
+<!-- desk -->
+<rect x="170" y="412" width="880" height="26" rx="10" fill="#3d3260" stroke="#13102a" stroke-width="5"/>
+<rect x="210" y="438" width="20" height="182" fill="#2a2140"/><rect x="990" y="438" width="20" height="182" fill="#2a2140"/>
+<!-- dad (taller, left) -->
+<g><path d="M360 620c0-120 20-200 110-205s115 80 115 205z" fill="#13102a"/>
+<circle cx="470" cy="352" r="46" fill="#13102a"/>
+<path d="M513 335a46 46 0 0 1-8 52M560 440c12 40 18 100 20 180" fill="none" stroke="#ffb257" stroke-width="5" stroke-linecap="round" opacity=".85"/>
+<path d="M430 322q40-30 82 2" fill="none" stroke="#ffd66b" stroke-width="4" stroke-linecap="round" opacity=".6"/></g>
+<!-- teen (hoodie, messy hair, right) -->
+<g><path d="M655 620c0-110 15-180 85-185s95 70 95 185z" fill="#13102a"/>
+<path d="M690 450c0-30 20-46 50-46s50 16 50 46" fill="#1d1838"/>
+<circle cx="740" cy="378" r="38" fill="#13102a"/>
+<path d="M706 362l-8-16 16 6-2-18 14 12 4-18 10 14 8-16 6 18 14-10-2 18 16-4-8 16" fill="#13102a" stroke="#13102a" stroke-width="4" stroke-linejoin="round"/>
+<path d="M705 360l-9-18 17 7M760 345l10-16 4 18" fill="none" stroke="#ffb257" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity=".8"/>
+<path d="M702 395a38 38 0 0 1 2-30M670 470c-8 40-12 90-14 150" fill="none" stroke="#ffb257" stroke-width="5" stroke-linecap="round" opacity=".85"/>
+<path d="M722 470v40M758 470v34" stroke="#ffd66b" stroke-width="3" stroke-linecap="round" opacity=".5"/></g>
+</svg>
+<div class="title"><h1>The Sunshine Factory</h1><p class="tag">A father and son making cool things together, between climbing and snowboarding adventures.</p></div>
+</section>
+<main>
+<p>We're a two-person studio in Utah: a dad and his son. When we're not on a rock wall or riding fresh snow, we're building games and other things we wish existed. Small, handmade, and made for fun.</p>
+<div class="chips"><span class="chip">🧗 Climbing</span><span class="chip">🏂 Snowboarding</span><span class="chip">🎮 Making games</span><span class="chip">🛠️ Building stuff</span></div>
+<h2>Our first project</h2>
+<a class="card" href="https://permitquest.thesunshinefactory.dev/"><img src="permitquest-icon.png" alt=""><div><b>Permit Quest</b><span>A road-trip quiz game for the Utah learner permit test. Coming soon to the App Store.</span></div></a>
+<h2>More soon</h2>
+<p>More coming soon. Probably after the next storm.</p>
+</main>
+<footer><p>© 2026 The Sunshine Factory LLC · Utah · <a href="mailto:chrisfarmer2011@gmail.com">Say hi</a></p></footer>
+</body></html>
