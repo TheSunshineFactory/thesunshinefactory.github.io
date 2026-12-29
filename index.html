@@ -3,9 +3,9 @@
 @font-face{font-family:Nunito;src:url(Nunito-latin.woff2) format("woff2");font-weight:400 900}
 :root{--ink:#2a2140;--orange:#ffb257;--sun:#ffd66b;--blue:#2f7fd8;--cream:#fff8ec}
 *{box-sizing:border-box}body{margin:0;font:18px/1.6 Nunito,system-ui,sans-serif;color:var(--ink);background:var(--cream)}
-.hero{background:#2a2140;border-bottom:4px solid var(--ink);text-align:center;color:var(--cream)}
+.hero{background:#2a1726;border-bottom:4px solid var(--ink);text-align:center;color:var(--cream)}
 .scene{display:block;width:100%;height:clamp(300px,52vw,560px)}
-.title{padding:6px 20px 40px;background:#2a2140}
+.title{padding:6px 20px 40px;background:#2a1726}
 .title h1{color:#ffd66b}
 h1{font:800 clamp(38px,9vw,64px)/1.05 Baloo,sans-serif;margin:18px 0 10px}
 .tag{font-size:20px;max-width:560px;margin:0 auto 28px}
@@ -21,67 +21,101 @@ footer{max-width:720px;margin:0 auto;padding:0 20px 32px;font-size:14px;color:#6
 a{color:var(--blue)}
 </style></head><body>
 <section class="hero">
-<svg class="scene" viewBox="0 0 1200 620" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration: a dad and his teenage son at a desk at night, lit by glowing screens">
+<svg class="scene" viewBox="0 0 1200 620" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration: a dad with long hair and his teenage son, both in backwards caps, at a desk by a sunset window, making things on glowing screens">
 <defs>
-<linearGradient id="room" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b1530"/><stop offset="1" stop-color="#2a2140"/></linearGradient>
-<radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffd66b" stop-opacity=".55"/><stop offset=".5" stop-color="#ffb257" stop-opacity=".18"/><stop offset="1" stop-color="#ffb257" stop-opacity="0"/></radialGradient>
-<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b2a5c"/><stop offset="1" stop-color="#4a3f7a"/></linearGradient>
-<linearGradient id="scr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff3b0"/><stop offset="1" stop-color="#ffc56b"/></linearGradient>
-<clipPath id="win"><rect x="70" y="70" width="210" height="170" rx="14"/></clipPath>
+<linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a2a3a"/><stop offset="1" stop-color="#2a1726"/></linearGradient>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a3470"/><stop offset=".45" stop-color="#d9607a"/><stop offset=".8" stop-color="#f6955a"/><stop offset="1" stop-color="#ffc46b"/></linearGradient>
+<radialGradient id="sunglow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff0b8" stop-opacity=".9"/><stop offset=".4" stop-color="#ffc46b" stop-opacity=".45"/><stop offset="1" stop-color="#ffc46b" stop-opacity="0"/></radialGradient>
+<radialGradient id="warm" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffcf7a" stop-opacity=".5"/><stop offset=".55" stop-color="#ff9d57" stop-opacity=".16"/><stop offset="1" stop-color="#ff9d57" stop-opacity="0"/></radialGradient>
+<radialGradient id="bulb" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffe9a8"/><stop offset=".35" stop-color="#ffc46b" stop-opacity=".6"/><stop offset="1" stop-color="#ffc46b" stop-opacity="0"/></radialGradient>
+<linearGradient id="scr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff1c4"/><stop offset="1" stop-color="#ffc77a"/></linearGradient>
+<linearGradient id="desk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8a4f3a"/><stop offset="1" stop-color="#5e3328"/></linearGradient>
+<clipPath id="win"><rect x="160" y="34" width="880" height="300" rx="10"/></clipPath>
 </defs>
-<rect width="1200" height="620" fill="url(#room)"/>
-<!-- window -->
-<g clip-path="url(#win)"><rect x="70" y="70" width="210" height="170" fill="url(#sky)"/>
-<circle cx="232" cy="110" r="18" fill="#fff6d6"/><circle cx="224" cy="104" r="16" fill="#3a3470" opacity=".0"/>
-<g fill="#fff" opacity=".8"><circle cx="110" cy="100" r="2"/><circle cx="160" cy="88" r="1.6"/><circle cx="190" cy="125" r="1.8"/><circle cx="130" cy="135" r="1.4"/></g>
-<path d="M70 240V200l50-55 30 30 45-60 50 55 35-25V240z" fill="#cfd8ff"/>
-<path d="M120 145l-14 16 10-2 6 6 6-8 8 3zM195 115l-16 18 10-3 7 7 7-8 10 2z" fill="#fff"/>
-<path d="M70 240v-18l70-28 60 22 80-30v54z" fill="#8a86c2"/></g>
-<rect x="70" y="70" width="210" height="170" rx="14" fill="none" stroke="#5b5190" stroke-width="8"/><path d="M175 70v170M70 155h210" stroke="#5b5190" stroke-width="6"/>
-<!-- carabiner and rope -->
-<circle cx="1010" cy="90" r="6" fill="#5b5190"/>
-<path d="M1010 96c-14 0-18 14-18 28s6 34 20 34 18-14 18-30-6-32-20-32z" fill="none" stroke="#ffb257" stroke-width="7" stroke-linecap="round"/>
-<path d="M1014 158c-30 30-40 60-10 74s50-30 20-50-60 10-40 50 50 30 40 60" fill="none" stroke="#e86f6f" stroke-width="8" stroke-linecap="round" opacity=".9"/>
-<!-- snowboard -->
-<g transform="rotate(8 1110 380)"><rect x="1082" y="190" width="58" height="330" rx="29" fill="#2f7fd8" stroke="#13102a" stroke-width="5"/><path d="M1095 250h32M1095 450h32" stroke="#ffd66b" stroke-width="10" stroke-linecap="round"/><circle cx="1111" cy="350" r="12" fill="#ffd66b"/></g>
-<!-- glows -->
-<ellipse cx="600" cy="330" rx="520" ry="260" fill="url(#glow)"/>
+<rect width="1200" height="620" fill="url(#wall)"/>
+<g stroke="#3a2030" stroke-width="3" opacity=".6"><path d="M0 120h160M1040 120h160M0 240h160M1040 240h160M0 360h1200M0 480h1200"/></g>
+<!-- window: layered sunset valley -->
+<g clip-path="url(#win)">
+<rect x="160" y="34" width="880" height="300" fill="url(#sky)"/>
+<rect x="160" y="250" width="880" height="90" fill="#5a2c4a"/>
+<g transform="translate(0,-74)"><circle cx="640" cy="250" r="150" fill="url(#sunglow)"/>
+<circle cx="640" cy="250" r="46" fill="#ffe6a0"/>
+<g fill="#fff3d0" opacity=".7"><circle cx="230" cy="70" r="2"/><circle cx="330" cy="54" r="1.6"/><circle cx="930" cy="64" r="2"/><circle cx="1000" cy="96" r="1.5"/><circle cx="820" cy="48" r="1.4"/></g>
+<path d="M160 260l90-60 70 40 110-90 90 70 60-30 120 80 90-60 110 70 80-40 60 30v124H160z" fill="#e0717a"/>
+<path d="M600 168l-22 18 12-2 10 8 10-8 14 3zM430 150l-24 22 14-4 10 9 9-9 14 2z" fill="#ffd9c4"/>
+<path d="M160 290l120-50 90 34 130-60 120 66 100-40 140 54 120-44 60 20v114H160z" fill="#b8536f"/>
+<path d="M160 312l140-30 120 26 150-40 140 38 140-26 150 24v100H160z" fill="#863f62"/>
+<g fill="#5a2c4a"><path d="M160 334v-26l20-50 20 50 10-30 18 46 14-34 16 44h40l14-40 16 40 18-56 20 56h60l12-30 14 30 16-48 18 48h80l14-36 16 36 20-60 22 60h50l12-30 14 30 18-44 18 44h70l16-42 16 42 20-58 20 58 12-28 14 28 16-50 18 50v4z"/></g></g>
+</g>
+<rect x="160" y="34" width="880" height="300" rx="10" fill="none" stroke="#2a1520" stroke-width="12"/>
+<path d="M453 34v300M747 34v300" stroke="#2a1520" stroke-width="9"/>
+<rect x="150" y="326" width="900" height="16" rx="5" fill="#6b3a2e" stroke="#2a1520" stroke-width="4"/>
+<!-- string lights -->
+<path d="M60 22q290 60 580 8t540 18" fill="none" stroke="#2a1520" stroke-width="3"/>
+<g><circle cx="140" cy="36" r="16" fill="url(#bulb)"/><circle cx="140" cy="36" r="5" fill="#ffe9a8"/><circle cx="300" cy="50" r="16" fill="url(#bulb)"/><circle cx="300" cy="50" r="5" fill="#ffe9a8"/><circle cx="470" cy="44" r="16" fill="url(#bulb)"/><circle cx="470" cy="44" r="5" fill="#ffe9a8"/><circle cx="640" cy="30" r="16" fill="url(#bulb)"/><circle cx="640" cy="30" r="5" fill="#ffe9a8"/><circle cx="810" cy="24" r="16" fill="url(#bulb)"/><circle cx="810" cy="24" r="5" fill="#ffe9a8"/><circle cx="980" cy="34" r="16" fill="url(#bulb)"/><circle cx="980" cy="34" r="5" fill="#ffe9a8"/><circle cx="1120" cy="44" r="16" fill="url(#bulb)"/><circle cx="1120" cy="44" r="5" fill="#ffe9a8"/></g>
+<!-- rope on hook, left wall -->
+<circle cx="90" cy="150" r="6" fill="#2a1520"/>
+<g fill="none" stroke="#d9705e" stroke-width="7" stroke-linecap="round"><ellipse cx="90" cy="205" rx="34" ry="50"/><ellipse cx="90" cy="210" rx="26" ry="42"/><path d="M78 252c-6 40 0 70 10 96"/></g>
+<path d="M90 156c-10 0-12 10-12 18s4 20 12 20 12-8 12-18-4-20-12-20z" fill="none" stroke="#ffb257" stroke-width="5"/>
+<!-- snowboard, right -->
+<g transform="rotate(7 1120 400)"><rect x="1092" y="200" width="58" height="330" rx="29" fill="#3f78b8" stroke="#1e1222" stroke-width="5"/><path d="M1104 260h34M1104 460h34" stroke="#ffcf7a" stroke-width="10" stroke-linecap="round"/><path d="M1121 330l10 20-10 20-10-20z" fill="#ffcf7a"/></g>
+<!-- plant -->
+<g><path d="M1000 412l8-36h44l8 36z" fill="#c4683f" stroke="#1e1222" stroke-width="4"/><g fill="#5b8a4e" stroke="#1e1222" stroke-width="3"><path d="M1030 378c-20-30-40-30-50-20 20 0 34 10 50 20z"/><path d="M1030 378c10-36 30-46 44-40-18 6-30 20-44 40z"/><path d="M1030 378c-4-40 6-56 14-60-4 20-8 40-14 60z"/></g></g>
+<!-- warm glow from screens and lamp -->
+<ellipse cx="620" cy="350" rx="560" ry="250" fill="url(#warm)"/>
+<!-- lamp -->
+<path d="M240 412l14-70M254 342l-34-52" stroke="#1e1222" stroke-width="6" stroke-linecap="round"/>
+<path d="M190 300l46-34 26 30-50 26z" fill="#d9705e" stroke="#1e1222" stroke-width="4" stroke-linejoin="round"/>
+<path d="M214 318l-40 94h150z" fill="#ffd27a" opacity=".18"/>
+<ellipse cx="238" cy="412" rx="30" ry="7" fill="#1e1222"/>
 <!-- monitors -->
-<g stroke="#13102a" stroke-width="6" stroke-linejoin="round">
-<rect x="300" y="215" width="230" height="160" rx="16" fill="url(#scr)"/>
-<rect x="555" y="195" width="250" height="180" rx="16" fill="url(#scr)"/>
-<rect x="830" y="235" width="170" height="140" rx="16" fill="url(#scr)"/>
-<path d="M405 375v40M680 375v40M915 375v40"/></g>
-<!-- screen 1: road map -->
-<path d="M325 345c40-10 30-60 80-70s40-40 100-40" fill="none" stroke="#2a2140" stroke-width="12" stroke-linecap="round"/>
-<path d="M325 345c40-10 30-60 80-70s40-40 100-40" fill="none" stroke="#fff" stroke-width="3" stroke-dasharray="8 8"/>
-<rect x="392" y="262" width="26" height="16" rx="5" fill="#e86f6f" stroke="#2a2140" stroke-width="3"/>
-<circle cx="505" cy="235" r="9" fill="#2f7fd8" stroke="#2a2140" stroke-width="3"/>
-<!-- screen 2: code -->
-<g stroke-width="9" stroke-linecap="round"><path d="M585 230h70M670 230h40" stroke="#2f7fd8"/><path d="M605 258h90M710 258h50" stroke="#e86f6f"/><path d="M605 286h60M680 286h80" stroke="#2a2140"/><path d="M625 314h110" stroke="#2f7fd8"/><path d="M585 342h50M650 342h30" stroke="#2a2140"/></g>
-<!-- screen 3: sprite -->
-<g fill="#2a2140"><rect x="895" y="275" width="40" height="40" rx="6" fill="#ffb257" stroke="#2a2140" stroke-width="4"/><circle cx="907" cy="292" r="4"/><circle cx="923" cy="292" r="4"/><path d="M905 303q10 8 20 0" fill="none" stroke="#2a2140" stroke-width="3" stroke-linecap="round"/></g>
-<path d="M850 345h130" stroke="#2a2140" stroke-width="5" stroke-linecap="round"/>
-<!-- sparks rising -->
-<g fill="#ffd66b"><path d="M430 160l6 14 14 6-14 6-6 14-6-14-14-6 14-6z"/><path d="M700 120l5 11 11 5-11 5-5 11-5-11-11-5 11-5z"/><path d="M930 175l4 9 9 4-9 4-4 9-4-9-9-4 9-4z"/></g>
-<g fill="none" stroke="#ffd66b" stroke-width="4" stroke-linecap="round"><circle cx="560" cy="135" r="11"/><path d="M560 115v-6M560 161v-6M540 135h-6M586 135h-6"/><path d="M820 150c10-14 26-14 32 0" /></g>
-<g fill="#fff3b0" opacity=".7"><circle cx="500" cy="180" r="3"/><circle cx="790" cy="190" r="3"/><circle cx="640" cy="160" r="2.5"/><circle cx="360" cy="190" r="2.5"/></g>
+<g stroke="#1e1222" stroke-width="6" stroke-linejoin="round">
+<rect x="310" y="222" width="220" height="150" rx="14" fill="url(#scr)"/>
+<rect x="555" y="202" width="240" height="170" rx="14" fill="url(#scr)"/>
+<rect x="820" y="240" width="160" height="132" rx="14" fill="url(#scr)"/>
+<path d="M420 372v40M675 372v40M900 372v40"/></g>
+<path d="M335 345c40-10 30-58 78-68s40-38 96-38" fill="none" stroke="#4a2a3a" stroke-width="12" stroke-linecap="round"/>
+<path d="M335 345c40-10 30-58 78-68s40-38 96-38" fill="none" stroke="#fff" stroke-width="3" stroke-dasharray="8 8"/>
+<rect x="400" y="264" width="26" height="16" rx="5" fill="#e0717a" stroke="#4a2a3a" stroke-width="3"/>
+<circle cx="508" cy="240" r="9" fill="#3f78b8" stroke="#4a2a3a" stroke-width="3"/>
+<g stroke-width="9" stroke-linecap="round"><path d="M585 236h70M670 236h40" stroke="#3f78b8"/><path d="M605 264h90M710 264h50" stroke="#e0717a"/><path d="M605 292h60M680 292h80" stroke="#4a2a3a"/><path d="M625 320h110" stroke="#3f78b8"/><path d="M585 346h50M650 346h30" stroke="#4a2a3a"/></g>
+<rect x="882" y="276" width="38" height="38" rx="6" fill="#ffb257" stroke="#4a2a3a" stroke-width="4"/><circle cx="894" cy="292" r="4" fill="#4a2a3a"/><circle cx="908" cy="292" r="4" fill="#4a2a3a"/><path d="M892 302q9 7 18 0" fill="none" stroke="#4a2a3a" stroke-width="3" stroke-linecap="round"/>
+<path d="M842 345h116" stroke="#4a2a3a" stroke-width="5" stroke-linecap="round"/>
+<!-- sparks -->
+<g fill="#ffe2a0"><path d="M440 168l6 14 14 6-14 6-6 14-6-14-14-6 14-6z"/><path d="M712 140l5 11 11 5-11 5-5 11-5-11-11-5 11-5z"/><path d="M930 190l4 9 9 4-9 4-4 9-4-9-9-4 9-4z"/></g>
 <!-- desk -->
-<rect x="170" y="412" width="880" height="26" rx="10" fill="#3d3260" stroke="#13102a" stroke-width="5"/>
-<rect x="210" y="438" width="20" height="182" fill="#2a2140"/><rect x="990" y="438" width="20" height="182" fill="#2a2140"/>
-<!-- dad (taller, left) -->
-<g><path d="M360 620c0-120 20-200 110-205s115 80 115 205z" fill="#13102a"/>
-<circle cx="470" cy="352" r="46" fill="#13102a"/>
-<path d="M513 335a46 46 0 0 1-8 52M560 440c12 40 18 100 20 180" fill="none" stroke="#ffb257" stroke-width="5" stroke-linecap="round" opacity=".85"/>
-<path d="M430 322q40-30 82 2" fill="none" stroke="#ffd66b" stroke-width="4" stroke-linecap="round" opacity=".6"/></g>
-<!-- teen (hoodie, messy hair, right) -->
-<g><path d="M655 620c0-110 15-180 85-185s95 70 95 185z" fill="#13102a"/>
-<path d="M690 450c0-30 20-46 50-46s50 16 50 46" fill="#1d1838"/>
-<circle cx="740" cy="378" r="38" fill="#13102a"/>
-<path d="M706 362l-8-16 16 6-2-18 14 12 4-18 10 14 8-16 6 18 14-10-2 18 16-4-8 16" fill="#13102a" stroke="#13102a" stroke-width="4" stroke-linejoin="round"/>
-<path d="M705 360l-9-18 17 7M760 345l10-16 4 18" fill="none" stroke="#ffb257" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity=".8"/>
-<path d="M702 395a38 38 0 0 1 2-30M670 470c-8 40-12 90-14 150" fill="none" stroke="#ffb257" stroke-width="5" stroke-linecap="round" opacity=".85"/>
-<path d="M722 470v40M758 470v34" stroke="#ffd66b" stroke-width="3" stroke-linecap="round" opacity=".5"/></g>
+<rect x="150" y="410" width="900" height="28" rx="8" fill="url(#desk)" stroke="#1e1222" stroke-width="5"/>
+<rect x="190" y="438" width="20" height="182" fill="#3a1f24"/><rect x="990" y="438" width="20" height="182" fill="#3a1f24"/>
+<!-- mug with steam -->
+<rect x="960" y="380" width="30" height="32" rx="6" fill="#e9d8c0" stroke="#1e1222" stroke-width="4"/><path d="M990 388c12 0 12 16 0 16" fill="none" stroke="#1e1222" stroke-width="4"/>
+<path d="M968 372c-6-10 6-14 0-24M982 372c-6-10 6-14 0-24" fill="none" stroke="#ffe2c4" stroke-width="3" stroke-linecap="round" opacity=".6"/>
+<!-- dad: long hair past shoulders, backwards cap -->
+<g>
+<path d="M350 620c0-118 22-196 120-200s122 82 122 200z" fill="#1e1222"/>
+<path d="M422 336c-8 50-14 104-30 150 10 6 18-2 26 4 10 6 20-2 30 3 12 6 22-2 32 2 12 5 22-3 32 2 10 4 18-4 28-2-14-48-20-102-26-159z" fill="#2d1a24"/>
+<circle cx="470" cy="346" r="44" fill="#1e1222"/>
+<path d="M424 346c-4 48-8 96-20 134" fill="none" stroke="#ffb257" stroke-width="4" stroke-linecap="round" opacity=".55"/>
+<path d="M516 346c4 48 8 96 20 134" fill="none" stroke="#ffb257" stroke-width="5" stroke-linecap="round" opacity=".85"/>
+<path d="M424 336a46 46 0 0 1 92 0z" fill="#3f78b8" stroke="#1e1222" stroke-width="4"/>
+<path d="M432 328c-22 0-46 8-58 22 16 6 40 2 62-10z" fill="#2f5f95" stroke="#1e1222" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="470" cy="292" r="5" fill="#2f5f95" stroke="#1e1222" stroke-width="3"/>
+<path d="M432 312q38-30 76 0" fill="none" stroke="#ffcf7a" stroke-width="3" stroke-linecap="round" opacity=".6"/>
+<path d="M590 470c8 40 10 90 10 150" fill="none" stroke="#ffb257" stroke-width="5" stroke-linecap="round" opacity=".7"/>
+</g>
+<!-- teen: hoodie, backwards cap, hair tufts -->
+<g>
+<path d="M660 620c0-108 16-176 86-180s96 70 96 180z" fill="#1e1222"/>
+<path d="M694 452c0-30 22-44 52-44s52 14 52 44" fill="#2d1a24"/>
+<circle cx="746" cy="372" r="38" fill="#1e1222"/>
+<path d="M710 374l-12 6 6-14-12 2 14-10M782 374l12 6-6-14 12 2-14-10" fill="#1e1222" stroke="#1e1222" stroke-width="5" stroke-linejoin="round"/>
+<path d="M784 372l12 6-6-12 10 2" fill="none" stroke="#ffb257" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity=".8"/>
+<path d="M708 364a38 38 0 0 1 76 0z" fill="#d9705e" stroke="#1e1222" stroke-width="4"/>
+<path d="M778 356c20 0 40 8 50 20-14 5-34 1-52-9z" fill="#b5584a" stroke="#1e1222" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="746" cy="326" r="4.5" fill="#b5584a" stroke="#1e1222" stroke-width="3"/>
+<path d="M716 344q30-24 60 0" fill="none" stroke="#ffcf7a" stroke-width="3" stroke-linecap="round" opacity=".6"/>
+<path d="M674 470c-8 40-12 90-14 150" fill="none" stroke="#ffb257" stroke-width="5" stroke-linecap="round" opacity=".8"/>
+<path d="M728 470v38M764 470v32" stroke="#ffcf7a" stroke-width="3" stroke-linecap="round" opacity=".45"/>
+</g>
 </svg>
 <div class="title"><h1>The Sunshine Factory</h1><p class="tag">A father and son making cool things together, between climbing and snowboarding adventures.</p></div>
 </section>
